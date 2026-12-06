@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="322" height="289" alt="bria-rmbg3-cutout" src="https://github.com/user-attachments/assets/e07c1af0-e99b-4e2d-b3ff-452f911c0d5a" />
+<img width="322" height="289" alt="bria-rmbg3-cutout" src="https://github.com/user-attachments/assets/e07c1af0-e99b-4e2d-b3ff-452f911c0d5a" /> </div>
 
 
 Hours: 3315 _____________________________________________ | Horas Cumpridas: 3315 _____________________________________
