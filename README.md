@@ -6,68 +6,68 @@
 Hours: 3315 __________________________________________ | Horas Cumpridas: 3315 __________________________________
 
 
-MAJOR, COMPUTER SCIENCE                                                                 |  BACHARELADO, CIÊNCIA DA COMPUTAÇÃO
+MAJOR, [COMPUTER SCIENCE](https://www.puc-rio.br/ensinopesq/ccg/ciencia_computacao.html)                                                                 |  BACHARELADO, [CIÊNCIA DA COMPUTAÇÃO](https://www.puc-rio.br/ensinopesq/ccg/ciencia_computacao.html)
 ----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------
-PROGRAMMING I                                                                           |  PROGRAMAÇÃO I
-SEMINARIES II                                                                           |  SEMINÁRIOS II
-LOGIC FOR COMPUTING                                                                     |  LÓGICA PARA A COMPUTAÇÃO
-THE HUMAN BEING AND THE RELIGIOUS PHENOMENON **(8.7)**                                  |  O HUMANO E O FENÔMENO RELIGIOSO **(8.7)**
-PHILOSOPHY OF SCIENCE **(10.0)**                                                        |  FILOSOFIA DA CIÊNCIA **(10.0)**
-THE CHRISTIANITY **(7.0)**                                                                  |  O CRISTIANISMO **(7.0)**
-INTRODUCTION TO COMPUTER ARCHITECTURE                                                   |  INTRODUÇÃO À ARQUITETURA DE COMPUTADORES
-CHINESE LANGUAGE I                                                                      |  LÍNGUA CHINESA I
-PROGRAMMING II                                                                          |  PROGRAMAÇÃO II
-DATABASE I                                                                              |  BANCO DE DADOS I
-CHRISTIAN ETHICS **(9.7)**                                                              |  ÉTICA CRISTÃ **(9.7)**
-PRINCIPLES OF GAME DESIGN                                                               |  PRINCÍPIOS DE JOGOS ELETRÔNICOS
-NEWTONIAN MECHANICS LAB                                                                 |  LABORATÓRIO DE MECÂNICA NEWTONIANA
-DEUTSCH I                                                                               |  ALEMÃO I
-ADVANCED DATA STRUCTURES                                                                |  ESTRUTURAS DE DADOS AVANÇADAS
-AGILE AND MULTI-PLATFORM PROGRAMMING FOR MOBILE DEVICES **(7.9)**                       |  PROGRAMAÇÃO ÁGIL E MULTIPLATAFORMA PARA DISPOSITIVOS MÓVEIS **(7.9)**
-ARTIFICIAL INTELLIGENCE                                                                 |  INTELIGÊNCIA ARTIFICIAL
-ENGLISH: READING **(9.0)**                                                              |  INGLÊS INSTRUMENTAL: LEITURA **(9.0)**
-COMPUTER ARCHITECTURE                                                                   |  SOFTWARE BÁSICO
-LEXICAL AND SYNTACTICAL ANALYSIS                                                        |  ANALISADORES LÉXICOS E SINTÁTICOS
-INTRODUCTION TO DISCRETE MATHEMATICS                                                    |  INTRODUÇÃO À MATEMÁTICA DISCRETA
-MODULAR PROGRAMMING                                                                     |  PROGRAMAÇÃO MODULAR
-BLOCKCHAIN DEVELOPMENT                                                                  |  DESENVOLVIMENTO EM BLOCKCHAIN
-OPERATING SYSTEMS                                                                       |  SISTEMAS OPERACIONAIS
-SEMINARIES **(7.5)**                                                                    |  SEMINÁRIOS **(7.5)**
-COMPUTER NETWORKS                                                                       |  REDES DE COMPUTADORES
-DATABASE II **(7.5)**                                                                   |  BANCO DE DADOS II **(7.5)**
-OBJECT-ORIENTED PROGRAMMING **(7.3)**                                                   |  PROGRAMAÇÃO ORIENTADA A OBJETOS **(7.3)**
-SOCIO-ENVIRONMENTAL ETHICS AND HUMAN RIGHTS **(10.0)**                                  |  ÉTICA SOCIOAMBIENTAL E DIREITOS HUMANOS **(10.0)**
-SOFTWARE ENGINEERING PRINCIPLES **(8.7)**                                               |  PRINCÍPIOS DE ENGENHARIA DE SOFTWARE **(8.7)**
-SOFTWARE MODELING **(7.3)**                                                             |  MODELAGEM DE SOFTWARE **(7.3)**
-SOFTWARE TESTING AND MEASUREMENT **(7.1)**                                              |  TESTE E MEDIÇÃO DE SOFTWARE **(7.1)**
-INTRODUCTION TO HUMAN-COMPUTER INTERACTION **(7.0)**                                    |  INTRODUÇÃO À INTERAÇÃO HUMANO-COMPUTADOR **(7.0)**
-INTERACTIVE APPLICATIONS **(10.0)**                                                     |  APLICAÇÕES INTERATIVAS **(10.0)**
-REQUIREMENTS ENGINEERING **(10.0)**                                                     |  ENGENHARIA DE REQUISITOS **(10.0)**
-DISCRETE STRUCTURES                                                                     |  ESTRUTURAS DISCRETAS
-ORIENTATION TO CALCULUS **(7.1)**                                                       |  ESTUDO ORIENTADO AO CÁLCULO **(7.1)**
-FINAL PROJECT I **(10.0)**                                                              |  PROJETO FINAL I **(10.0)**
-ENTREPRENEURSHIP PLANNING **(8.8)**                                                     |  PLANEJAMENTO DE NOVOS EMPREENDIMENTOS **(8.8)**
-MICROCONTROLLER PROGRAMMING **(7.6)**                                                   |  PROGRAMAÇÃO DE MICROCONTROLADORES **(7.6)**
-WEB PROGRAMMING **(9.9)**                                                               |  PROGRAMAÇÃO WEB **(9.9)**
-ALGORITHM ANALYSIS                                                                      |  ANÁLISE DE ALGORITMOS
-SINGLE-VARIABLE CALCULUS                                                                |  CÁLCULO A UMA VARIÁVEL
-GAME DEVELOPMENT: GODOT DEVELOPMENT **(8.3)**                                           |  DESENVOLVIMENTO DE JOGOS: DESENVOLVIMENTO COM GODOT **(8.3)**
-CYBERSECURITY                                                                           |  SEGURANÇA DA INFORMAÇÃO
-LINEAR ALGEBRA                                                                          |  ÁLGEBRA LINEAR
-SYSTEMS DESIGN AND CONSTRUCTION **(9.4)**                                               |  PROJETO E CONSTRUÇÃO DE SISTEMAS **(9.4)**
-COMPUTER GRAPHICS **(7.6)**                                                             |  COMPUTAÇÃO GRÁFICA **(7.6)**
-LEGAL CONCEPTS FOR ENTREPRENEURS **(8.5)**                                              |  NOÇÕES DE DIREITO PARA EMPREENDEDORES **(8.5)**
-COMPETITIVE PROGRAMMING **(9.2)**                                                       |  PROGRAMAÇÃO COMPETITIVA **(9.2)**
-MULTIVARIABLE CALCULUS                                                                  |  CÁLCULO A VÁRIAS VARIÁVEIS
-SUPERVISED INTERNSHIP                                                                   |  ESTÁGIO SUPERVISIONADO
+[PROGRAMMING I](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=inf1005)                                                                           |  [PROGRAMAÇÃO I](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=inf1005)
+[SEMINARIES II](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=inf1812)                                                                           |  [SEMINÁRIOS II](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=inf1812)
+[LOGIC FOR COMPUTING](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=inf1009)                                                                     |  [LÓGICA PARA A COMPUTAÇÃO](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=inf1009)
+[THE HUMAN BEING AND THE RELIGIOUS PHENOMENON](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=cre1100) **(8.7)**                                  |  [O HUMANO E O FENÔMENO RELIGIOSO](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=cre1100) **(8.7)**
+[PHILOSOPHY OF SCIENCE](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=fil1002) **(10.0)**                                                        |  [FILOSOFIA DA CIÊNCIA](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=fil1002) **(10.0)**
+[THE CHRISTIANITY](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=CRE1127) **(7.0)**                                                                  |  [O CRISTIANISMO](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=CRE1127) **(7.0)**
+[INTRODUCTION TO COMPUTER ARCHITECTURE](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1008)                                                   |  [INTRODUÇÃO À ARQUITETURA DE COMPUTADORES](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1008)
+[CHINESE LANGUAGE I](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=LET1870)                                                                      |  [LÍNGUA CHINESA I](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=LET1870)
+[PROGRAMMING II](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=inf1007)                                                                          |  [PROGRAMAÇÃO II](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=inf1007)
+[DATABASE I](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1383)                                                                              |  [BANCO DE DADOS I](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1383)
+[CHRISTIAN ETHICS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=CRE1141) **(9.7)**                                                              |  [ÉTICA CRISTÃ](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=CRE1141) **(9.7)**
+[PRINCIPLES OF GAME DESIGN](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=DSG1431)                                                               |  [PRINCÍPIOS DE JOGOS ELETRÔNICOS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=DSG1431)
+[NEWTONIAN MECHANICS LAB](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=FIS1034)                                                                 |  [LABORATÓRIO DE MECÂNICA NEWTONIANA](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=FIS1034)
+[DEUTSCH I](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=LET1501)                                                                               |  [ALEMÃO I](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=LET1501)
+[ADVANCED DATA STRUCTURES](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=inf1010)                                                                |  [ESTRUTURAS DE DADOS AVANÇADAS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=inf1010)
+[AGILE AND MULTI-PLATFORM PROGRAMMING FOR MOBILE DEVICES](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1300) **(7.9)**                       |  [PROGRAMAÇÃO ÁGIL E MULTIPLATAFORMA PARA DISPOSITIVOS MÓVEIS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1300) **(7.9)**
+[ARTIFICIAL INTELLIGENCE](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1771)                                                                 |  [INTELIGÊNCIA ARTIFICIAL](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1771)
+[ENGLISH: READING](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=LET1113) **(9.0)**                                                              |  [INGLÊS INSTRUMENTAL: LEITURA](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=LET1113) **(9.0)**
+[COMPUTER ARCHITECTURE](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1018)                                                                   |  [SOFTWARE BÁSICO](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1018)
+[LEXICAL AND SYNTACTICAL ANALYSIS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1022)                                                        |  [ANALISADORES LÉXICOS E SINTÁTICOS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1022)
+[INTRODUCTION TO DISCRETE MATHEMATICS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=MAT1320)                                                    |  [INTRODUÇÃO À MATEMÁTICA DISCRETA](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=MAT1320)
+[MODULAR PROGRAMMING](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1301)                                                                     |  [PROGRAMAÇÃO MODULAR](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1301)
+[BLOCKCHAIN DEVELOPMENT](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1305)                                                                  |  [DESENVOLVIMENTO EM BLOCKCHAIN](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1305)
+[OPERATING SYSTEMS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1316)                                                                       |  [SISTEMAS OPERACIONAIS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1316)
+[SEMINARIES](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1014) **(7.5)**                                                                    |  [SEMINÁRIOS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1014) **(7.5)**
+[COMPUTER NETWORKS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1317)                                                                       |  [REDES DE COMPUTADORES](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1317)
+[DATABASE II](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1340) **(7.5)**                                                                   |  [BANCO DE DADOS II](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1340) **(7.5)**
+[OBJECT-ORIENTED PROGRAMMING](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1636) **(7.3)**                                                   |  [PROGRAMAÇÃO ORIENTADA A OBJETOS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1636) **(7.3)**
+[SOCIO-ENVIRONMENTAL ETHICS AND HUMAN RIGHTS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=CRE1175) **(10.0)**                                  |  [ÉTICA SOCIOAMBIENTAL E DIREITOS HUMANOS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=CRE1175) **(10.0)**
+[SOFTWARE ENGINEERING PRINCIPLES](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1629) **(8.7)**                                               |  [PRINCÍPIOS DE ENGENHARIA DE SOFTWARE](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1629) **(8.7)**
+[SOFTWARE MODELING](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1013) **(7.3)**                                                             |  [MODELAGEM DE SOFTWARE](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1013) **(7.3)**
+[SOFTWARE TESTING AND MEASUREMENT](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1027) **(7.1)**                                              |  [TESTE E MEDIÇÃO DE SOFTWARE](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1027) **(7.1)**
+[INTRODUCTION TO HUMAN-COMPUTER INTERACTION](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1403) **(7.0)**                                    |  [INTRODUÇÃO À INTERAÇÃO HUMANO-COMPUTADOR](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1403) **(7.0)**
+[INTERACTIVE APPLICATIONS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1039) **(10.0)**                                                     |  [APLICAÇÕES INTERATIVAS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1039) **(10.0)**
+[REQUIREMENTS ENGINEERING](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1377) **(10.0)**                                                     |  [ENGENHARIA DE REQUISITOS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1377) **(10.0)**
+[DISCRETE STRUCTURES](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1631)                                                                     |  [ESTRUTURAS DISCRETAS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1631)
+[ORIENTATION TO CALCULUS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=MAT1006) **(7.1)**                                                       |  [ESTUDO ORIENTADO AO CÁLCULO ](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=MAT1006)**(7.1)**
+[FINAL PROJECT I](INF1950) **(10.0)**                                                              |  [PROJETO FINAL I](INF1950) **(10.0)**
+[ENTREPRENEURSHIP PLANNING](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=EMP1505) **(8.8)**                                                     |  [PLANEJAMENTO DE NOVOS EMPREENDIMENTOS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=EMP1505) **(8.8)**
+[MICROCONTROLLER PROGRAMMING](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=ENG1419) **(7.6)**                                                   |  [PROGRAMAÇÃO DE MICROCONTROLADORES](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=ENG1419) **(7.6)**
+[WEB PROGRAMMING](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1407) **(9.9)**                                                               |  [PROGRAMAÇÃO WEB](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1407) **(9.9)**
+[ALGORITHM ANALYSIS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1721)                                                                      |  [ANÁLISE DE ALGORITMOS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1721)
+[SINGLE-VARIABLE CALCULUS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=MAT4161)                                                                |  [CÁLCULO A UMA VARIÁVEL](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=MAT4161)
+[GAME DEVELOPMENT: GODOT DEVELOPMENT](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1307) **(8.3)**                                           |  [DESENVOLVIMENTO DE JOGOS: DESENVOLVIMENTO COM GODOT](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1307) **(8.3)**
+[CYBERSECURITY](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1416)                                                                           |  [SEGURANÇA DA INFORMAÇÃO](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1416)
+[LINEAR ALGEBRA](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=MAT4200)                                                                          |  [ÁLGEBRA LINEAR](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=MAT4200)
+[SYSTEMS DESIGN AND CONSTRUCTION](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1028) **(9.4)**                                               |  [PROJETO E CONSTRUÇÃO DE SISTEMAS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1028) **(9.4)**
+[COMPUTER GRAPHICS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1761) **(7.6)**                                                             |  [COMPUTAÇÃO GRÁFICA](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1761) **(7.6)**
+[LEGAL CONCEPTS FOR ENTREPRENEURS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=JUR1022) **(8.5)**                                              |  [NOÇÕES DE DIREITO PARA EMPREENDEDORES](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=JUR1022) **(8.5)**
+[COMPETITIVE PROGRAMMING](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1173) **(9.2)**                                                       |  [PROGRAMAÇÃO COMPETITIVA](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1173) **(9.2)**
+[MULTIVARIABLE CALCULUS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=MAT4162)                                                                  |  [CÁLCULO A VÁRIAS VARIÁVEIS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=MAT4162)
+[SUPERVISED INTERNSHIP](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1920)                                                                   |  [ESTÁGIO SUPERVISIONADO](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1920)
 
 
-MINOR, IT MANAGEMENT                                                                    |  DOMÍNIO ADICIONAL, GERÊNCIA EM TI
+MINOR, [IT MANAGEMENT](https://www.puc-rio.br/ensinopesq/ccg/dominios.html#gerencia_ti)                                                                    |  DOMÍNIO ADICIONAL, [GERÊNCIA EM TI](https://www.puc-rio.br/ensinopesq/ccg/dominios.html#gerencia_ti)
 ----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------
-PRINCIPLES OF INFORMATION SYSTEMS **(8.6)**                                             |  PRINCÍPIOS DE SISTEMAS DA INFORMAÇÃO **(8.6)**
-BUSINESS ANALYSIS                                                                       |  ANÁLISE EMPRESARIAL
-INTRODUCTION TO FINANCE **(8.5)**                                                       |  INTRODUÇÃO À FINANÇAS **(8.5)**
-INTRODUCTION TO ADMINISTRATIVE ANALYSIS **(8.4)**                                       |  INTRODUÇÃO À ANÁLISE ADMINISTRATIVA **(8.4)**
-PRINCIPLES OF IT GOVERNANCE **(7.6)**                                                   |  PRINCÍPIOS DE GOVERNANÇA EM TI **(7.6)**
-IT PROJECT MANAGEMENT **(7.6)**                                                         |  GERÊNCIA DE PROJETOS EM INFORMÁTICA **(7.6)**
-INTRODUCTION TO DATA SCIENCE **(10.0)**                                                 |  INTRODUÇÃO À CIÊNCIA DE DADOS **(10.0)**
+[PRINCIPLES OF INFORMATION SYSTEMS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1020) **(8.6)**                                             |  [PRINCÍPIOS DE SISTEMAS DE INFORMAÇÃO](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1020) **(8.6)**
+[BUSINESS ANALYSIS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=ADM1010)                                                                       |  [ANÁLISE EMPRESARIAL](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=ADM1010)
+[INTRODUCTION TO FINANCE](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=ADM1019) **(8.5)**                                                       |  [INTRODUÇÃO À FINANÇAS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=ADM1019) **(8.5)**
+[INTRODUCTION TO ADMINISTRATIVE ANALYSIS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=ADM1006) **(8.4)**                                       |  [INTRODUÇÃO À ANÁLISE ADMINISTRATIVA](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=ADM1006) **(8.4)**
+[PRINCIPLES OF IT GOVERNANCE](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1021) **(7.6)**                                                   |  [PRINCÍPIOS DE GOVERNANÇA EM TI](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1021) **(7.6)**
+[IT PROJECT MANAGEMENT](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1410) **(7.6)**                                                         |  [GERÊNCIA DE PROJETOS EM INFORMÁTICA](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1410) **(7.6)**
+[INTRODUCTION TO DATA SCIENCE](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1032) **(10.0)**                                                 |  [INTRODUÇÃO À CIÊNCIA DE DADOS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1032) **(10.0)**
