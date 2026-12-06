@@ -5,7 +5,7 @@ SEMINARIES II                                                                   
 LOGIC FOR COMPUTING                                                                     |  LÓGICA PARA A COMPUTAÇÃO
 THE HUMAN BEING AND THE RELIGIOUS PHENOMENON **(8.7)**                                  |  O HUMANO E O FENÔMENO RELIGIOSO **(8.7)**
 PHILOSOPHY OF SCIENCE **(10.0)**                                                        |  FILOSOFIA DA CIÊNCIA **(10.0)**
-CHRISTIANITY **(7.0)**                                                                  |  CRISTIANISMO **(7.0)**
+THE CHRISTIANITY **(7.0)**                                                                  |  O CRISTIANISMO **(7.0)**
 INTRODUCTION TO COMPUTER ARCHITECTURE                                                   |  INTRODUÇÃO À ARQUITETURA DE COMPUTADORES
 CHINESE LANGUAGE I                                                                      |  LÍNGUA CHINESA I
 PROGRAMMING II                                                                          |  PROGRAMAÇÃO II
@@ -17,12 +17,12 @@ DEUTSCH I                                                                       
 ADVANCED DATA STRUCTURES                                                                |  ESTRUTURAS DE DADOS AVANÇADAS
 AGILE AND MULTI-PLATFORM PROGRAMMING FOR MOBILE DEVICES **(7.9)**                       |  PROGRAMAÇÃO ÁGIL E MULTIPLATAFORMA PARA DISPOSITIVOS MÓVEIS **(7.9)**
 ARTIFICIAL INTELLIGENCE                                                                 |  INTELIGÊNCIA ARTIFICIAL
-ENGLISH: READING **(9.0)**                                                              |  INGLÊS: LEITRA **(9.0)**
-COMPUTER ARCHITECTURE                                                                   |  ARQUITETURA DE COMPUTADORES
-LEXICAL AND SYNTACTICAL ANALYSIS                                                        |  ANÁLISADORES LÉXICOS E SINTÁTICOS
+ENGLISH: READING **(9.0)**                                                              |  INGLÊS INSTRUMENTAL: LEITURA **(9.0)**
+COMPUTER ARCHITECTURE                                                                   |  SOFTWARE BÁSICO
+LEXICAL AND SYNTACTICAL ANALYSIS                                                        |  ANALISADORES LÉXICOS E SINTÁTICOS
 INTRODUCTION TO DISCRETE MATHEMATICS                                                    |  INTRODUÇÃO À MATEMÁTICA DISCRETA
 MODULAR PROGRAMMING                                                                     |  PROGRAMAÇÃO MODULAR
-BLOCKCHAIN DEVELOPMENT                                                                  |  DESENVOLUÇÃO EM BLOCKCHAIN
+BLOCKCHAIN DEVELOPMENT                                                                  |  DESENVOLVIMENTO EM BLOCKCHAIN
 OPERATING SYSTEMS                                                                       |  SISTEMAS OPERACIONAIS
 SEMINARIES **(7.5)**                                                                    |  SEMINÁRIOS **(7.5)**
 COMPUTER NETWORKS                                                                       |  REDES DE COMPUTADORES
@@ -35,22 +35,22 @@ SOFTWARE TESTING AND MEASUREMENT **(7.1)**                                      
 INTRODUCTION TO HUMAN-COMPUTER INTERACTION **(7.0)**                                    |  INTRODUÇÃO À INTERAÇÃO HUMANO-COMPUTADOR **(7.0)**
 INTERACTIVE APPLICATIONS **(10.0)**                                                     |  APLICAÇÕES INTERATIVAS **(10.0)**
 REQUIREMENTS ENGINEERING **(10.0)**                                                     |  ENGENHARIA DE REQUISITOS **(10.0)**
-DISCRETE STRUCTURES                                                                     |  ESTRUTURAS DISCRETES
+DISCRETE STRUCTURES                                                                     |  ESTRUTURAS DISCRETAS
 ORIENTATION TO CALCULUS **(7.1)**                                                       |  ESTUDO ORIENTADO AO CÁLCULO **(7.1)**
 FINAL PROJECT I **(10.0)**                                                              |  PROJETO FINAL I **(10.0)**
 ENTREPRENEURSHIP PLANNING **(8.8)**                                                     |  PLANEJAMENTO DE NOVOS EMPREENDIMENTOS **(8.8)**
 MICROCONTROLLER PROGRAMMING **(7.6)**                                                   |  PROGRAMAÇÃO DE MICROCONTROLADORES **(7.6)**
 WEB PROGRAMMING **(9.9)**                                                               |  PROGRAMAÇÃO WEB **(9.9)**
 ALGORITHM ANALYSIS                                                                      |  ANÁLISE DE ALGORITMOS
-SINGLE-VARIABLE CALCULUS                                                                |  CÁLCULO DE UMA VARIÁVEL
-GAME DEVELOPMENT: GODOT DEVELOPMENT **(8.3)**                                           |  DESENVILVIMENTO DE JOGOS: DESENVILVIMENTO COM GODOT **(8.3)**
+SINGLE-VARIABLE CALCULUS                                                                |  CÁLCULO A UMA VARIÁVEL
+GAME DEVELOPMENT: GODOT DEVELOPMENT **(8.3)**                                           |  DESENVOLVIMENTO DE JOGOS: DESENVOLVIMENTO COM GODOT **(8.3)**
 CYBERSECURITY                                                                           |  SEGURANÇA DA INFORMAÇÃO
 LINEAR ALGEBRA                                                                          |  ÁLGEBRA LINEAR
-SYSTEMS DESIGN AND CONSTRUCTION **(9.4)**                                               |  PROJETO E CONSTRUÇÃO DE SISTEMOS **(9.4)**
+SYSTEMS DESIGN AND CONSTRUCTION **(9.4)**                                               |  PROJETO E CONSTRUÇÃO DE SISTEMAS **(9.4)**
 COMPUTER GRAPHICS **(7.6)**                                                             |  COMPUTAÇÃO GRÁFICA **(7.6)**
 LEGAL CONCEPTS FOR ENTREPRENEURS **(8.5)**                                              |  NOÇÕES DE DIREITO PARA EMPREENDEDORES **(8.5)**
 COMPETITIVE PROGRAMMING **(9.2)**                                                       |  PROGRAMAÇÃO COMPETITIVA **(9.2)**
-MULTIVARIABLE CALCULUS                                                                  |  CÁLCULO DE VÁRIAS VARIÁVEIS
+MULTIVARIABLE CALCULUS                                                                  |  CÁLCULO A VÁRIAS VARIÁVEIS
 SUPERVISED INTERNSHIP                                                                   |  ESTÁGIO SUPERVISIONADO
 
 
@@ -61,5 +61,5 @@ BUSINESS ANALYSIS                                                               
 INTRODUCTION TO FINANCE **(8.5)**                                                       |  INTRODUÇÃO À FINANÇAS **(8.5)**
 INTRODUCTION TO ADMINISTRATIVE ANALYSIS **(8.4)**                                       |  INTRODUÇÃO À ANÁLISE ADMINISTRATIVA **(8.4)**
 PRINCIPLES OF IT GOVERNANCE **(7.6)**                                                   |  PRINCÍPIOS DE GOVERNANÇA EM TI **(7.6)**
-IT PROJECT MANAGEMENT **(7.6)**                                                         |  GERÊNCIA DE PROJETOS DE INFORMÁTICA **(7.6)**
+IT PROJECT MANAGEMENT **(7.6)**                                                         |  GERÊNCIA DE PROJETOS EM INFORMÁTICA **(7.6)**
 INTRODUCTION TO DATA SCIENCE **(10.0)**                                                 |  INTRODUÇÃO À CIÊNCIA DE DADOS **(10.0)**
