@@ -3,7 +3,7 @@
 <img width="322" height="289" alt="bria-rmbg3-cutout" src="https://github.com/user-attachments/assets/e07c1af0-e99b-4e2d-b3ff-452f911c0d5a" /> </div>
 
 
-Hours: 3315 __________________________________________ | Horas Cumpridas: 3315 _____________________________________
+Hours: 3315 ___________________________________________ | Horas Cumpridas: 3315 _____________________________________
 
 
 MAJOR, COMPUTER SCIENCE                                                                 |  BACHARELADO, CIÊNCIA DA COMPUTAÇÃO
