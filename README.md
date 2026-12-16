@@ -3,7 +3,7 @@
 <img width="322" height="289" alt="bria-rmbg3-cutout" src="https://github.com/user-attachments/assets/e07c1af0-e99b-4e2d-b3ff-452f911c0d5a" /> </div>
 
 
-Hours: 3375 / 3375 ________________________________________ | Horas Cumpridas: 3375 / 3375 ____________________________
+Hours: 3375 / 3375 ______________________________________ | Horas Cumpridas: 3375 / 3375 ____________________________
 
 
 MAJOR, [COMPUTER SCIENCE](https://www.puc-rio.br/ensinopesq/ccg/ciencia_computacao.html)                                                                 |  BACHARELADO, [CIÊNCIA DA COMPUTAÇÃO](https://www.puc-rio.br/ensinopesq/ccg/ciencia_computacao.html)
