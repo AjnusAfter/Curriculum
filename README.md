@@ -3,7 +3,7 @@
 <img width="322" height="289" alt="bria-rmbg3-cutout" src="https://github.com/user-attachments/assets/e07c1af0-e99b-4e2d-b3ff-452f911c0d5a" /> </div>
 
 
-Hours: 3315 __________________________________________ | Horas Cumpridas: 3315 __________________________________
+Hours: 3375 __________________________________________ | Horas Cumpridas: 3375 __________________________________
 
 
 MAJOR, [COMPUTER SCIENCE](https://www.puc-rio.br/ensinopesq/ccg/ciencia_computacao.html)                                                                 |  BACHARELADO, [CIÊNCIA DA COMPUTAÇÃO](https://www.puc-rio.br/ensinopesq/ccg/ciencia_computacao.html)
@@ -61,6 +61,7 @@ MAJOR, [COMPUTER SCIENCE](https://www.puc-rio.br/ensinopesq/ccg/ciencia_computac
 [COMPETITIVE PROGRAMMING](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1173) **(9.2)**                                                       |  [PROGRAMAÇÃO COMPETITIVA](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1173) **(9.2)**
 [MULTIVARIABLE CALCULUS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=MAT4162)                                                                  |  [CÁLCULO A VÁRIAS VARIÁVEIS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=MAT4162)
 [SUPERVISED INTERNSHIP](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1920)                                                                   |  [ESTÁGIO SUPERVISIONADO](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1920)
+[COMPUTATIONAL PROBABILITY](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1036) **(6.8)**                                                       |  [PROBABILIDADE COMPUTACIONAL](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1036) **(6.8)**
 
 
 MINOR, [IT MANAGEMENT](https://www.puc-rio.br/ensinopesq/ccg/dominios.html#gerencia_ti)                                                                    |  DOMÍNIO ADICIONAL, [GERÊNCIA EM TI](https://www.puc-rio.br/ensinopesq/ccg/dominios.html#gerencia_ti)
