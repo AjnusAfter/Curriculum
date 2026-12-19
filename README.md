@@ -6,7 +6,7 @@
 Hours: 3375 / 3375 ___________________________________ | Horas Cumpridas: 3375 / 3375 ___________________________
 
 
-MAJOR, [COMPUTER SCIENCE](https://www.puc-rio.br/ensinopesq/ccg/ciencia_computacao.html)                                                                 |  BACHARELADO, [CIÊNCIA DA COMPUTAÇÃO](https://www.puc-rio.br/ensinopesq/ccg/ciencia_computacao.html)
+MAJOR: [COMPUTER SCIENCE](https://www.puc-rio.br/ensinopesq/ccg/ciencia_computacao.html)                                                                 |  BACHARELADO: [CIÊNCIA DA COMPUTAÇÃO](https://www.puc-rio.br/ensinopesq/ccg/ciencia_computacao.html)
 ----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------
 [PROGRAMMING I](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=inf1005)                                                                           |  [PROGRAMAÇÃO I](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=inf1005)
 [SEMINARIES II](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=inf1812)                                                                           |  [SEMINÁRIOS II](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=inf1812)
@@ -64,7 +64,7 @@ MAJOR, [COMPUTER SCIENCE](https://www.puc-rio.br/ensinopesq/ccg/ciencia_computac
 [COMPUTATIONAL PROBABILITY](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1036) **(C+)**                                                       |  [PROBABILIDADE COMPUTACIONAL](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1036) **(6.8)**
 
 
-MINOR, [IT MANAGEMENT](https://www.puc-rio.br/ensinopesq/ccg/dominios.html#gerencia_ti)                                                                    |  DOMÍNIO ADICIONAL, [GERÊNCIA EM TI](https://www.puc-rio.br/ensinopesq/ccg/dominios.html#gerencia_ti)
+MINOR: [IT MANAGEMENT](https://www.puc-rio.br/ensinopesq/ccg/dominios.html#gerencia_ti)                                                                    |  DOMÍNIO ADICIONAL: [GERÊNCIA DA TECONOLOGIA DA INFORMAÇÃO](https://www.puc-rio.br/ensinopesq/ccg/dominios.html#gerencia_ti)
 ----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------
 [PRINCIPLES OF INFORMATION SYSTEMS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1020) **(A-)**                                             |  [PRINCÍPIOS DE SISTEMAS DE INFORMAÇÃO](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1020) **(8.6)**
 [BUSINESS ANALYSIS](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=ADM1010)                                                                       |  [ANÁLISE EMPRESARIAL](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=ADM1010)
